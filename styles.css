@@ -1,0 +1,13 @@
+.pokemon{
+    border: 2px solid black;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 200px;
+}
+span{
+    font-weight: bold;
+    text-align: center;
+    display: block;
+}
